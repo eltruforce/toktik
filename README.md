@@ -19,3 +19,5 @@ If you encounter compatibility issues with Flutter or its dependencies, it is hi
 ---
 
 Feel free to contribute or open issues to improve the project!
+
+**Author:** Based on the course by Fernando Herrera (Devtalles)
